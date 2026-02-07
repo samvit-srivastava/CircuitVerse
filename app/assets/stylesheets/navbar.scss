@@ -676,6 +676,14 @@
   .auth-buttons-container {
     width: 100%;
   }
+
+  // Fix: Make collapsed navbar scrollable in mobile landscape mode when viewport height is limited
+  .navbar-collapse {
+    max-height: calc(100vh - 96px);
+    max-height: calc(100dvh - 96px);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
 }
 
 .margin-lg-0 {
